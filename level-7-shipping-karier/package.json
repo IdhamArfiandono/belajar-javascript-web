@@ -1,0 +1,12 @@
+{
+  "name": "level-7-shipping-karier",
+  "private": true,
+  "type": "module",
+  "description": "Dependensi tes Level 7 (cuma pembaca YAML). Jalankan sekali: npm install",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devDependencies": {
+    "yaml": "^2.8.1"
+  }
+}

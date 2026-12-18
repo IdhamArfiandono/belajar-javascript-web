@@ -1,0 +1,9 @@
+{
+  "name": "level-3-applied-ai",
+  "private": true,
+  "type": "module",
+  "description": "Level 3 tidak butuh npm install: tesnya cuma pakai modul bawaan Node.js (minimal Node 22.13, disarankan versi LTS terbaru).",
+  "engines": {
+    "node": ">=22.13"
+  }
+}

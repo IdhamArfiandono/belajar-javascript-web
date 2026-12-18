@@ -1,0 +1,4 @@
+node_modules/
+.uji-tmp/
+.env
+*.db

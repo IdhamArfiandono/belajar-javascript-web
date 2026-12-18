@@ -1,0 +1,19 @@
+{
+  // Dipakai editor (VS Code) dan perintah `npm run cek-tipe`.
+  // Node.js menjalankan file .ts langsung dengan "type stripping": tipe dihapus, kode jalan.
+  // Karena itu: tanpa build, import wajib pakai akhiran .ts, dan hanya sintaks TypeScript yang "bisa dihapus".
+  "compilerOptions": {
+    "target": "es2023",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true,
+    "types": ["node"]
+  },
+  "include": ["**/*.ts"],
+  "exclude": ["node_modules", ".uji-tmp", "**/prisma/**"]
+}

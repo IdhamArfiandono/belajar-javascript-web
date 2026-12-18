@@ -1,0 +1,11 @@
+{
+  "name": "level-2-web-frontend",
+  "private": true,
+  "type": "module",
+  "description": "Dependensi untuk tes otomatis Level 2 (jsdom, esbuild, TypeScript). Jalankan: npm install",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.0.1",
+    "typescript": "^7.0.2"
+  }
+}

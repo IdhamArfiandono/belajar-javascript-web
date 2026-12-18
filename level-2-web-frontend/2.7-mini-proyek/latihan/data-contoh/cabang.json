@@ -1,0 +1,14 @@
+[
+  { "kode": "JKT-01", "nama": "Jakarta Pusat", "kota": "Jakarta", "omzet": 132500000, "target": 120000000 },
+  { "kode": "JKT-02", "nama": "Jakarta Selatan", "kota": "Jakarta", "omzet": 98400000, "target": 110000000 },
+  { "kode": "JKT-03", "nama": "Kelapa Gading", "kota": "Jakarta", "omzet": 71200000, "target": 100000000 },
+  { "kode": "BDG-01", "nama": "Bandung Dago", "kota": "Bandung", "omzet": 86000000, "target": 95000000 },
+  { "kode": "BDG-02", "nama": "Bandung Kota", "kota": "Bandung", "omzet": 54300000, "target": 90000000 },
+  { "kode": "SBY-01", "nama": "Surabaya Tunjungan", "kota": "Surabaya", "omzet": 102000000, "target": 100000000 },
+  { "kode": "SBY-02", "nama": "Surabaya Timur", "kota": "Surabaya", "omzet": 61500000, "target": 85000000 },
+  { "kode": "MDN-01", "nama": "Medan Merdeka", "kota": "Medan", "omzet": 76800000, "target": 80000000 },
+  { "kode": "SMG-01", "nama": "Semarang Simpang Lima", "kota": "Semarang", "omzet": 69900000, "target": 75000000 },
+  { "kode": "MKS-01", "nama": "Makassar Losari", "kota": "Makassar", "omzet": 45100000, "target": 70000000 },
+  { "kode": "YGY-01", "nama": "Yogyakarta Malioboro", "kota": "Yogyakarta", "omzet": 83200000, "target": 80000000 },
+  { "kode": "BGR-01", "nama": "Pajajaran Raya", "kota": "Bogor", "omzet": 38000000, "target": 65000000 }
+]

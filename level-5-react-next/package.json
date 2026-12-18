@@ -1,0 +1,24 @@
+{
+  "name": "level-5-react-next",
+  "private": true,
+  "type": "module",
+  "description": "Dependensi tes Level 5 (React, esbuild, Zod, TypeScript). Jalankan sekali: npm install. Proyek Vite/Next.js sungguhan dibuat terpisah (lihat materi).",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "cek-tipe": "tsc -p ."
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/node": "^22.18.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}

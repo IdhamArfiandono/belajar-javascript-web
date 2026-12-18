@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.local
+penjualan.json
+.DS_Store
+dist/
+
+# Jawaban latihan
+jawaban*
+_maintainer/solusi/
+_maintainer/salah/
+# Arsip yang berisi salinan jawaban
+Claude outputs/
+
+# File coba-coba
+coba*
+mtk*

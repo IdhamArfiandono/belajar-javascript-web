@@ -1,0 +1,79 @@
+{
+  "auditReportVersion": 2,
+  "vulnerabilities": {
+    "pembaca-csv": {
+      "name": "pembaca-csv",
+      "severity": "high",
+      "isDirect": true,
+      "via": [{ "title": "Prototype pollution (contoh fiktif)", "severity": "high", "range": "<2.3.1" }],
+      "effects": [],
+      "range": "<2.3.1",
+      "nodes": ["node_modules/pembaca-csv"],
+      "fixAvailable": true
+    },
+    "parser-argumen": {
+      "name": "parser-argumen",
+      "severity": "critical",
+      "isDirect": false,
+      "via": [{ "title": "Prototype pollution (contoh fiktif)", "severity": "critical", "range": "<1.2.6" }],
+      "effects": ["pembuat-folder"],
+      "range": "<1.2.6",
+      "nodes": ["node_modules/parser-argumen"],
+      "fixAvailable": true
+    },
+    "pembuat-folder": {
+      "name": "pembuat-folder",
+      "severity": "critical",
+      "isDirect": true,
+      "via": ["parser-argumen"],
+      "effects": [],
+      "range": "0.4.0 - 0.5.1",
+      "nodes": ["node_modules/pembuat-folder"],
+      "fixAvailable": { "name": "pembuat-folder", "version": "3.0.1", "isSemVerMajor": true }
+    },
+    "klien-http": {
+      "name": "klien-http",
+      "severity": "critical",
+      "isDirect": true,
+      "via": [{ "title": "SSRF (contoh fiktif)", "severity": "critical", "range": "<=0.9.0" }],
+      "effects": [],
+      "range": "<=0.9.0",
+      "nodes": ["node_modules/klien-http"],
+      "fixAvailable": false
+    },
+    "server-mini": {
+      "name": "server-mini",
+      "severity": "moderate",
+      "isDirect": true,
+      "via": ["kue-cookie"],
+      "effects": [],
+      "range": "<5.0.0",
+      "nodes": ["node_modules/server-mini"],
+      "fixAvailable": { "name": "server-mini", "version": "5.1.0", "isSemVerMajor": true }
+    },
+    "kue-cookie": {
+      "name": "kue-cookie",
+      "severity": "low",
+      "isDirect": false,
+      "via": [{ "title": "Validasi nama cookie (contoh fiktif)", "severity": "low", "range": "<0.7.0" }],
+      "effects": ["server-mini"],
+      "range": "<0.7.0",
+      "nodes": ["node_modules/kue-cookie"],
+      "fixAvailable": { "name": "server-mini", "version": "5.1.0", "isSemVerMajor": true }
+    },
+    "format-tanggal": {
+      "name": "format-tanggal",
+      "severity": "high",
+      "isDirect": false,
+      "via": [{ "title": "ReDoS (contoh fiktif)", "severity": "high", "range": "<2.29.4" }],
+      "effects": [],
+      "range": "<2.29.4",
+      "nodes": ["node_modules/format-tanggal"],
+      "fixAvailable": true
+    }
+  },
+  "metadata": {
+    "vulnerabilities": { "info": 0, "low": 1, "moderate": 1, "high": 2, "critical": 3, "total": 7 },
+    "dependencies": { "prod": 120, "dev": 340, "optional": 2, "peer": 0, "peerOptional": 0, "total": 461 }
+  }
+}
